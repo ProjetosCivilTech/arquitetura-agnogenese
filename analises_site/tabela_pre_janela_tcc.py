@@ -78,7 +78,7 @@ def main():
         check(f'{t}: n (valências, pré-janela)', n, e['n'])
         for s in 'CFNA':
             check(f'{t}: % {s}', p[s], e[s])
-        check(f'{t}: razão C:F (≈)', round(razao), e['razao'])
+        check(f'{t}: razão C:F (aprox.)', round(razao), e['razao'])
         check(f'{t}: % Contrária no corpus inteiro (Tabela 3)', corpus_C, e['corpus_C'])
         linhas.append([t, n] + [pt(100 * tot[s] / n) for s in 'CFNA'] + [f'{razao:.1f}'.replace('.', ','), pt(corpus_C)])
     print()
