@@ -1,0 +1,433 @@
+﻿topico;mes_fim;valencia;valor_inteiro;valor_estimado;incerteza_1sigma_un;classe_de_confianca;metodo_do_vertice
+Lula;2014-01-31;Favorável;2;1,9;0,12;A;reta
+Lula;2014-02-28;Favorável;2;1,99;0,09;A;reta
+Lula;2014-03-31;Favorável;1;0,94;0,09;A;reta
+Lula;2014-04-30;Favorável;7;6,92;0,09;A;reta
+Lula;2014-05-31;Favorável;8;7,97;0,09;A;reta
+Lula;2014-06-30;Favorável;13;12,97;0,09;A;reta
+Lula;2014-07-31;Favorável;5;4,98;0,09;A;reta
+Lula;2014-08-31;Favorável;0;-0,02;0,09;A;reta
+Lula;2014-09-30;Favorável;7;6,91;0,09;A;reta
+Lula;2014-10-31;Favorável;8;7,96;0,09;A;reta
+Lula;2014-11-30;Favorável;6;5,95;0,09;A;reta
+Lula;2014-12-31;Favorável;7;6,98;0,09;A;reta
+Lula;2015-01-31;Favorável;5;4,94;0,09;A;reta
+Lula;2015-02-28;Favorável;4;3,96;0,09;A;reta
+Lula;2015-03-31;Favorável;4;3,95;0,09;A;reta
+Lula;2015-04-30;Favorável;0;0,02;0,1;A;reta
+Lula;2015-05-31;Favorável;1;0,96;0,12;A;reta
+Lula;2015-06-30;Favorável;1;1,06;0,12;A;reta
+Lula;2014-01-31;Contrária;18;17,91;0,12;A;reta
+Lula;2014-02-28;Contrária;52;52,0;0,09;A;reta
+Lula;2014-03-31;Contrária;64;64,03;0,09;A;reta
+Lula;2014-04-30;Contrária;69;69,01;0,09;A;reta
+Lula;2014-05-31;Contrária;99;99,08;0,09;A;reta
+Lula;2014-06-30;Contrária;75;75,06;0,09;A;reta
+Lula;2014-07-31;Contrária;65;65,05;0,09;A;reta
+Lula;2014-08-31;Contrária;44;44,0;0,09;A;reta
+Lula;2014-09-30;Contrária;72;72,04;0,09;A;reta
+Lula;2014-10-31;Contrária;79;79,08;0,09;A;reta
+Lula;2014-11-30;Contrária;45;45,03;0,09;A;reta
+Lula;2014-12-31;Contrária;50;50,0;0,09;A;reta
+Lula;2015-01-31;Contrária;54;54,0;0,09;A;reta
+Lula;2015-02-28;Contrária;84;84,03;0,09;A;reta
+Lula;2015-03-31;Contrária;86;86,07;0,09;A;reta
+Lula;2015-04-30;Contrária;60;60,04;0,09;A;reta
+Lula;2015-05-31;Contrária;61;61,05;0,09;A;reta
+Lula;2015-06-30;Contrária;75;75,01;0,12;A;reta
+Lula;2014-01-31;Neutra;24;24,0;0,12;A;reta
+Lula;2014-02-28;Neutra;15;14,96;0,09;A;reta
+Lula;2014-03-31;Neutra;19;18,95;0,09;A;reta
+Lula;2014-04-30;Neutra;18;17,99;0,09;A;reta
+Lula;2014-05-31;Neutra;16;15,96;0,09;A;reta
+Lula;2014-06-30;Neutra;28;27,98;0,09;A;reta
+Lula;2014-07-31;Neutra;26;25,97;0,09;A;reta
+Lula;2014-08-31;Neutra;37;36,99;0,09;A;reta
+Lula;2014-09-30;Neutra;60;60,02;0,09;A;reta
+Lula;2014-10-31;Neutra;37;37,02;0,09;A;reta
+Lula;2014-11-30;Neutra;33;33,01;0,09;A;reta
+Lula;2014-12-31;Neutra;22;21,98;0,09;A;reta
+Lula;2015-01-31;Neutra;24;23,97;0,09;A;reta
+Lula;2015-02-28;Neutra;38;38,0;0,09;A;reta
+Lula;2015-03-31;Neutra;34;34,01;0,09;A;reta
+Lula;2015-04-30;Neutra;13;12,96;0,09;A;reta
+Lula;2015-05-31;Neutra;17;16,95;0,09;A;reta
+Lula;2015-06-30;Neutra;40;39,95;0,12;A;reta
+Lula;2014-01-31;Ambivalente;3;2,97;0,12;A;reta
+Lula;2014-02-28;Ambivalente;0;-0,07;0,09;A;reta
+Lula;2014-03-31;Ambivalente;3;2,94;0,09;A;reta
+Lula;2014-04-30;Ambivalente;7;6,97;0,09;A;reta
+Lula;2014-05-31;Ambivalente;3;2,94;0,09;A;reta
+Lula;2014-06-30;Ambivalente;5;4,96;0,09;A;reta
+Lula;2014-07-31;Ambivalente;3;2,96;0,09;A;reta
+Lula;2014-08-31;Ambivalente;2;1,94;0,09;A;reta
+Lula;2014-09-30;Ambivalente;1;0,93;0,09;A;reta
+Lula;2014-10-31;Ambivalente;6;5,94;0,09;A;reta
+Lula;2014-11-30;Ambivalente;5;4,97;0,09;A;reta
+Lula;2014-12-31;Ambivalente;3;2,89;0,09;A;reta
+Lula;2015-01-31;Ambivalente;3;2,85;0,09;A;reta
+Lula;2015-02-28;Ambivalente;3;2,89;0,09;A;reta
+Lula;2015-03-31;Ambivalente;5;4,97;0,09;A;reta
+Lula;2015-04-30;Ambivalente;3;2,97;0,09;A;reta
+Lula;2015-05-31;Ambivalente;4;3,93;0,09;A;reta
+Lula;2015-06-30;Ambivalente;2;1,97;0,12;A;reta
+Judiciário Federal;2014-01-31;Favorável;5;4,88;0,12;A;reta
+Judiciário Federal;2014-02-28;Favorável;19;18,95;0,09;A;reta
+Judiciário Federal;2014-03-31;Favorável;11;11,05;0,14;A;reta
+Judiciário Federal;2014-04-30;Favorável;17;16,96;0,09;A;reta
+Judiciário Federal;2014-05-31;Favorável;21;20,99;0,09;A;reta
+Judiciário Federal;2014-06-30;Favorável;12;11,97;0,09;A;reta
+Judiciário Federal;2014-07-31;Favorável;9;8,97;0,09;A;reta
+Judiciário Federal;2014-08-31;Favorável;4;3,94;0,09;A;reta
+Judiciário Federal;2014-09-30;Favorável;3;2,98;0,09;A;reta
+Judiciário Federal;2014-10-31;Favorável;10;9,94;0,09;A;reta
+Judiciário Federal;2014-11-30;Favorável;12;11,98;0,09;A;reta
+Judiciário Federal;2014-12-31;Favorável;11;10,94;0,09;A;reta
+Judiciário Federal;2015-01-31;Favorável;10;9,95;0,09;A;reta
+Judiciário Federal;2015-02-28;Favorável;5;4,97;0,09;A;reta
+Judiciário Federal;2015-03-31;Favorável;20;19,99;0,09;A;reta
+Judiciário Federal;2015-04-30;Favorável;14;13,95;0,09;A;reta
+Judiciário Federal;2015-05-31;Favorável;17;16,98;0,09;A;reta
+Judiciário Federal;2015-06-30;Favorável;10;9,95;0,12;A;reta
+Judiciário Federal;2014-01-31;Contrária;6;5,93;0,12;A;reta
+Judiciário Federal;2014-02-28;Contrária;10;9,97;0,09;A;reta
+Judiciário Federal;2014-03-31;Contrária;15;14,97;0,09;A;reta
+Judiciário Federal;2014-04-30;Contrária;5;4,95;0,09;A;reta
+Judiciário Federal;2014-05-31;Contrária;23;22,99;0,09;A;reta
+Judiciário Federal;2014-06-30;Contrária;8;7,91;0,09;A;reta
+Judiciário Federal;2014-07-31;Contrária;8;7,91;0,09;A;reta
+Judiciário Federal;2014-08-31;Contrária;9;8,94;0,09;A;reta
+Judiciário Federal;2014-09-30;Contrária;8;7,97;0,09;A;reta
+Judiciário Federal;2014-10-31;Contrária;11;10,96;0,09;A;reta
+Judiciário Federal;2014-11-30;Contrária;20;19,98;0,09;A;reta
+Judiciário Federal;2014-12-31;Contrária;5;4,95;0,09;A;reta
+Judiciário Federal;2015-01-31;Contrária;3;2,94;0,09;A;reta
+Judiciário Federal;2015-02-28;Contrária;13;12,95;0,09;A;reta
+Judiciário Federal;2015-03-31;Contrária;19;18,96;0,09;A;reta
+Judiciário Federal;2015-04-30;Contrária;15;15,0;0,09;A;reta
+Judiciário Federal;2015-05-31;Contrária;12;11,95;0,09;A;reta
+Judiciário Federal;2015-06-30;Contrária;12;11,97;0,12;A;reta
+Judiciário Federal;2014-01-31;Neutra;23;22,97;0,12;A;reta
+Judiciário Federal;2014-02-28;Neutra;18;17,98;0,09;A;reta
+Judiciário Federal;2014-03-31;Neutra;11;10,92;0,09;A;reta
+Judiciário Federal;2014-04-30;Neutra;24;23,97;0,09;A;reta
+Judiciário Federal;2014-05-31;Neutra;23;22,99;0,09;A;reta
+Judiciário Federal;2014-06-30;Neutra;36;35,98;0,09;A;reta
+Judiciário Federal;2014-07-31;Neutra;37;37,02;0,09;A;reta
+Judiciário Federal;2014-08-31;Neutra;25;24,95;0,09;A;reta
+Judiciário Federal;2014-09-30;Neutra;39;39,03;0,09;A;reta
+Judiciário Federal;2014-10-31;Neutra;29;28,97;0,09;A;reta
+Judiciário Federal;2014-11-30;Neutra;66;66,02;0,09;A;reta
+Judiciário Federal;2014-12-31;Neutra;69;69,05;0,09;A;reta
+Judiciário Federal;2015-01-31;Neutra;37;36,99;0,09;A;reta
+Judiciário Federal;2015-02-28;Neutra;71;71,05;0,09;A;reta
+Judiciário Federal;2015-03-31;Neutra;80;80,04;0,09;A;reta
+Judiciário Federal;2015-04-30;Neutra;70;70,03;0,09;A;reta
+Judiciário Federal;2015-05-31;Neutra;95;95,07;0,09;A;reta
+Judiciário Federal;2015-06-30;Neutra;62;62,03;0,12;A;reta
+Judiciário Federal;2014-01-31;Ambivalente;3;2,99;0,12;A;reta
+Judiciário Federal;2014-02-28;Ambivalente;2;1,93;0,09;A;reta
+Judiciário Federal;2014-03-31;Ambivalente;6;5,95;0,09;A;reta
+Judiciário Federal;2014-04-30;Ambivalente;4;3,95;0,09;A;reta
+Judiciário Federal;2014-05-31;Ambivalente;14;13,97;0,09;A;reta
+Judiciário Federal;2014-06-30;Ambivalente;4;3,96;0,09;A;reta
+Judiciário Federal;2014-07-31;Ambivalente;2;1,94;0,09;A;reta
+Judiciário Federal;2014-08-31;Ambivalente;2;1,95;0,09;A;reta
+Judiciário Federal;2014-09-30;Ambivalente;0;-0,04;0,09;A;reta
+Judiciário Federal;2014-10-31;Ambivalente;2;1,95;0,09;A;reta
+Judiciário Federal;2014-11-30;Ambivalente;4;3,94;0,09;A;reta
+Judiciário Federal;2014-12-31;Ambivalente;0;-0,04;0,12;A;reta
+Judiciário Federal;2015-01-31;Ambivalente;0;-0,07;0,12;A;reta
+Judiciário Federal;2015-02-28;Ambivalente;3;2,9;0,09;A;reta
+Judiciário Federal;2015-03-31;Ambivalente;3;2,92;0,1;A;reta
+Judiciário Federal;2015-04-30;Ambivalente;4;3,96;0,09;A;reta
+Judiciário Federal;2015-05-31;Ambivalente;5;4,93;0,09;A;reta
+Judiciário Federal;2015-06-30;Ambivalente;2;1,96;0,12;A;reta
+Legislativo Federal;2014-01-31;Favorável;3;2,93;0,17;A;reta
+Legislativo Federal;2014-02-28;Favorável;10;9,91;0,12;A;reta
+Legislativo Federal;2014-03-31;Favorável;11;10,94;0,12;A;reta
+Legislativo Federal;2014-04-30;Favorável;17;16,98;0,12;A;reta
+Legislativo Federal;2014-05-31;Favorável;17;16,99;0,12;A;reta
+Legislativo Federal;2014-06-30;Favorável;12;11,94;0,12;A;reta
+Legislativo Federal;2014-07-31;Favorável;1;0,95;0,12;A;reta
+Legislativo Federal;2014-08-31;Favorável;3;2,92;0,12;A;reta
+Legislativo Federal;2014-09-30;Favorável;0;-0,09;0,12;A;reta
+Legislativo Federal;2014-10-31;Favorável;5;4,94;0,12;A;reta
+Legislativo Federal;2014-11-30;Favorável;7;6,9;0,12;A;reta
+Legislativo Federal;2014-12-31;Favorável;6;5,78;0,16;A;reta
+Legislativo Federal;2015-01-31;Favorável;1;0,96;0,12;A;reta
+Legislativo Federal;2015-02-28;Favorável;5;4,96;0,12;A;reta
+Legislativo Federal;2015-03-31;Favorável;7;6,91;0,12;A;reta
+Legislativo Federal;2015-04-30;Favorável;13;12,94;0,12;A;reta
+Legislativo Federal;2015-05-31;Favorável;10;9,93;0,12;A;reta
+Legislativo Federal;2015-06-30;Favorável;9;8,9;0,17;A;reta
+Legislativo Federal;2014-01-31;Contrária;8;7,92;0,17;A;reta
+Legislativo Federal;2014-02-28;Contrária;37;36,96;0,12;A;reta
+Legislativo Federal;2014-03-31;Contrária;49;49,0;0,12;A;reta
+Legislativo Federal;2014-04-30;Contrária;47;46,97;0,12;A;reta
+Legislativo Federal;2014-05-31;Contrária;56;56,01;0,12;A;reta
+Legislativo Federal;2014-06-30;Contrária;30;29,98;0,12;A;reta
+Legislativo Federal;2014-07-31;Contrária;28;27,96;0,12;A;reta
+Legislativo Federal;2014-08-31;Contrária;15;14,93;0,12;A;reta
+Legislativo Federal;2014-09-30;Contrária;30;29,95;0,12;A;reta
+Legislativo Federal;2014-10-31;Contrária;14;13,91;0,12;A;reta
+Legislativo Federal;2014-11-30;Contrária;49;48,96;0,12;A;reta
+Legislativo Federal;2014-12-31;Contrária;42;41,98;0,12;A;reta
+Legislativo Federal;2015-01-31;Contrária;24;23,97;0,12;A;reta
+Legislativo Federal;2015-02-28;Contrária;27;26,93;0,12;A;reta
+Legislativo Federal;2015-03-31;Contrária;83;83,0;0,13;A;reta
+Legislativo Federal;2015-04-30;Contrária;58;58,0;0,12;A;reta
+Legislativo Federal;2015-05-31;Contrária;81;81,02;0,12;A;reta
+Legislativo Federal;2015-06-30;Contrária;64;64,04;0,17;A;reta
+Legislativo Federal;2014-01-31;Neutra;32;31,99;0,17;A;reta
+Legislativo Federal;2014-02-28;Neutra;14;13,95;0,12;A;reta
+Legislativo Federal;2014-03-31;Neutra;19;18,95;0,12;A;reta
+Legislativo Federal;2014-04-30;Neutra;24;23,97;0,12;A;reta
+Legislativo Federal;2014-05-31;Neutra;27;26,93;0,12;A;reta
+Legislativo Federal;2014-06-30;Neutra;67;66,95;0,12;A;reta
+Legislativo Federal;2014-07-31;Neutra;69;69,03;0,12;A;reta
+Legislativo Federal;2014-08-31;Neutra;61;61,01;0,12;A;reta
+Legislativo Federal;2014-09-30;Neutra;58;57,99;0,12;A;reta
+Legislativo Federal;2014-10-31;Neutra;45;44,98;0,12;A;reta
+Legislativo Federal;2014-11-30;Neutra;56;56,01;0,12;A;reta
+Legislativo Federal;2014-12-31;Neutra;54;53,98;0,12;A;reta
+Legislativo Federal;2015-01-31;Neutra;49;48,95;0,12;A;reta
+Legislativo Federal;2015-02-28;Neutra;96;96,01;0,12;A;reta
+Legislativo Federal;2015-03-31;Neutra;120;120,08;0,12;A;reta
+Legislativo Federal;2015-04-30;Neutra;96;96,05;0,12;A;reta
+Legislativo Federal;2015-05-31;Neutra;121;121,09;0,12;A;reta
+Legislativo Federal;2015-06-30;Neutra;80;80,1;0,17;A;reta
+Legislativo Federal;2014-01-31;Ambivalente;2;1,93;0,17;A;reta
+Legislativo Federal;2014-02-28;Ambivalente;5;4,92;0,12;A;reta
+Legislativo Federal;2014-03-31;Ambivalente;4;3,91;0,12;A;reta
+Legislativo Federal;2014-04-30;Ambivalente;7;6,94;0,12;A;reta
+Legislativo Federal;2014-05-31;Ambivalente;9;8,91;0,12;A;reta
+Legislativo Federal;2014-06-30;Ambivalente;2;1,91;0,12;A;reta
+Legislativo Federal;2014-07-31;Ambivalente;3;2,94;0,12;A;reta
+Legislativo Federal;2014-08-31;Ambivalente;0;-0,09;0,12;A;reta
+Legislativo Federal;2014-09-30;Ambivalente;3;2,91;0,12;A;reta
+Legislativo Federal;2014-10-31;Ambivalente;1;0,97;0,12;A;reta
+Legislativo Federal;2014-11-30;Ambivalente;3;2,9;0,12;A;reta
+Legislativo Federal;2014-12-31;Ambivalente;6;6,01;0,14;A;reta
+Legislativo Federal;2015-01-31;Ambivalente;2;1,86;0,12;A;reta
+Legislativo Federal;2015-02-28;Ambivalente;7;6,9;0,12;A;reta
+Legislativo Federal;2015-03-31;Ambivalente;14;13,95;0,12;A;reta
+Legislativo Federal;2015-04-30;Ambivalente;6;5,92;0,12;A;reta
+Legislativo Federal;2015-05-31;Ambivalente;16;15,96;0,12;A;reta
+Legislativo Federal;2015-06-30;Ambivalente;5;4,93;0,17;A;reta
+Política;2014-01-31;Favorável;30;30,21;0,94;C;reta
+Política;2014-02-28;Favorável;26;25,75;0,71;C;reta
+Política;2014-03-31;Favorável;21;21,1;0,71;C;reta
+Política;2014-04-30;Favorável;31;30,63;0,71;C;reta
+Política;2014-05-31;Favorável;36;35,92;0,71;C;reta
+Política;2014-06-30;Favorável;32;31,92;0,94;C;reta
+Política;2014-07-31;Favorável;32;32,31;0,94;C;reta
+Política;2014-08-31;Favorável;24;23,85;0,71;C;reta
+Política;2014-09-30;Favorável;18;17,74;0,71;C;reta
+Política;2014-10-31;Favorável;60;59,88;0,71;C;reta
+Política;2014-11-30;Favorável;65;65,03;0,71;C;reta
+Política;2014-12-31;Favorável;49;48,93;0,71;C;reta
+Política;2015-01-31;Favorável;36;35,88;0,71;C;reta
+Política;2015-02-28;Favorável;18;17,85;0,71;C;reta
+Política;2015-03-31;Favorável;36;35,88;0,71;C;reta
+Política;2015-04-30;Favorável;43;42,71;0,8;C;reta
+Política;2015-05-31;Favorável;38;38,47;0,71;C;reta
+Política;2015-06-30;Favorável;41;41,34;0,94;C;reta
+Política;2014-01-31;Contrária;283;282,86;0,94;C;reta
+Política;2014-02-28;Contrária;350;350,0;0,71;C;reta
+Política;2014-03-31;Contrária;386;385,92;0,71;C;reta
+Política;2014-04-30;Contrária;446;445,91;0,71;C;reta
+Política;2014-05-31;Contrária;490;490,22;0,71;C;reta
+Política;2014-06-30;Contrária;367;367,14;0,71;C;reta
+Política;2014-07-31;Contrária;420;420,07;0,71;C;reta
+Política;2014-08-31;Contrária;332;332,02;0,71;C;reta
+Política;2014-09-30;Contrária;497;496,83;0,71;C;reta
+Política;2014-10-31;Contrária;512;512,3;0,71;C;reta
+Política;2014-11-30;Contrária;535;535,0;0,71;C;reta
+Política;2014-12-31;Contrária;556;556,17;0,71;C;reta
+Política;2015-01-31;Contrária;517;517,06;0,71;C;reta
+Política;2015-02-28;Contrária;530;530,04;0,71;C;reta
+Política;2015-03-31;Contrária;746;746,25;0,71;C;reta
+Política;2015-04-30;Contrária;604;604,12;0,71;C;reta
+Política;2015-05-31;Contrária;616;616,1;0,71;C;reta
+Política;2015-06-30;Contrária;487;487,28;0,94;C;reta
+Política;2014-01-31;Neutra;144;143,97;0,94;C;reta
+Política;2014-02-28;Neutra;68;67,98;0,71;C;reta
+Política;2014-03-31;Neutra;82;82,06;0,71;C;reta
+Política;2014-04-30;Neutra;81;80,58;1,02;C;reta
+Política;2014-05-31;Neutra;85;84,61;0,71;C;reta
+Política;2014-06-30;Neutra;172;171,91;0,71;C;reta
+Política;2014-07-31;Neutra;204;203,87;0,71;C;reta
+Política;2014-08-31;Neutra;394;393,89;0,71;C;reta
+Política;2014-09-30;Neutra;465;465,14;0,71;C;reta
+Política;2014-10-31;Neutra;374;374,28;0,71;C;reta
+Política;2014-11-30;Neutra;216;216,12;0,71;C;reta
+Política;2014-12-31;Neutra;245;244,95;0,71;C;reta
+Política;2015-01-31;Neutra;290;290,11;0,71;C;reta
+Política;2015-02-28;Neutra;284;284,02;0,71;C;reta
+Política;2015-03-31;Neutra;231;231,06;0,71;C;reta
+Política;2015-04-30;Neutra;220;219,87;0,71;C;reta
+Política;2015-05-31;Neutra;209;208,83;0,71;C;reta
+Política;2015-06-30;Neutra;206;205,57;0,94;C;reta
+Política;2014-01-31;Ambivalente;54;53,99;0,94;C;reta
+Política;2014-02-28;Ambivalente;27;26,92;0,71;C;reta
+Política;2014-03-31;Ambivalente;46;45,93;0,71;C;reta
+Política;2014-04-30;Ambivalente;41;40,91;0,71;C;reta
+Política;2014-05-31;Ambivalente;26;25,52;0,78;C;reta
+Política;2014-06-30;Ambivalente;26;26,25;0,71;C;reta
+Política;2014-07-31;Ambivalente;37;37,39;0,71;C;reta
+Política;2014-08-31;Ambivalente;17;16,58;0,71;C;reta
+Política;2014-09-30;Ambivalente;30;30,12;0,71;C;reta
+Política;2014-10-31;Ambivalente;86;85,83;0,71;C;reta
+Política;2014-11-30;Ambivalente;66;65,86;0,71;C;reta
+Política;2014-12-31;Ambivalente;73;73,17;0,71;C;reta
+Política;2015-01-31;Ambivalente;44;43,9;0,71;C;reta
+Política;2015-02-28;Ambivalente;32;31,91;0,71;C;reta
+Política;2015-03-31;Ambivalente;56;55,91;0,71;C;reta
+Política;2015-04-30;Ambivalente;38;38,07;0,71;C;reta
+Política;2015-05-31;Ambivalente;78;77,94;0,71;C;reta
+Política;2015-06-30;Ambivalente;42;41,83;0,94;C;reta
+PT;2014-01-31;Favorável;1;0,85;1,0;B;estimado (oculto)
+PT;2014-02-28;Favorável;1;0,85;0,3;B;reta
+PT;2014-03-31;Favorável;1;0,85;0,22;B;reta
+PT;2014-04-30;Favorável;1;0,85;0,3;B;reta
+PT;2014-05-31;Favorável;3;2,73;0,3;B;reta
+PT;2014-06-30;Favorável;8;7,92;0,22;B;reta
+PT;2014-07-31;Favorável;1;0,72;0,23;B;reta
+PT;2014-08-31;Favorável;2;2,03;0,23;B;reta
+PT;2014-09-30;Favorável;4;3,97;0,22;B;reta
+PT;2014-10-31;Favorável;9;8,91;0,22;B;reta
+PT;2014-11-30;Favorável;2;1,77;0,22;B;reta
+PT;2014-12-31;Favorável;2;1,95;0,28;B;reta
+PT;2015-01-31;Favorável;1;0,74;0,24;B;reta
+PT;2015-02-28;Favorável;4;3,85;0,22;B;reta
+PT;2015-03-31;Favorável;6;5,88;0,22;B;reta
+PT;2015-04-30;Favorável;0;0,03;0,25;B;reta
+PT;2015-05-31;Favorável;2;1,94;0,28;B;reta
+PT;2015-06-30;Favorável;1;0,6;0,3;B;reta
+PT;2014-01-31;Contrária;85;84,97;0,3;B;reta
+PT;2014-02-28;Contrária;118;118,01;0,22;B;reta
+PT;2014-03-31;Contrária;108;107,99;0,22;B;reta
+PT;2014-04-30;Contrária;137;136,98;0,22;B;reta
+PT;2014-05-31;Contrária;186;186,14;0,22;B;reta
+PT;2014-06-30;Contrária;136;136,07;0,22;B;reta
+PT;2014-07-31;Contrária;97;96,99;0,22;B;reta
+PT;2014-08-31;Contrária;91;90,98;0,22;B;reta
+PT;2014-09-30;Contrária;135;135,04;0,22;B;reta
+PT;2014-10-31;Contrária;149;149,08;0,22;B;reta
+PT;2014-11-30;Contrária;147;147,05;0,22;B;reta
+PT;2014-12-31;Contrária;142;142,08;0,22;B;reta
+PT;2015-01-31;Contrária;131;131,03;0,22;B;reta
+PT;2015-02-28;Contrária;177;177,07;0,22;B;reta
+PT;2015-03-31;Contrária;220;220,17;0,22;B;reta
+PT;2015-04-30;Contrária;198;198,16;0,22;B;reta
+PT;2015-05-31;Contrária;160;160,17;0,22;B;reta
+PT;2015-06-30;Contrária;124;123,96;0,3;B;reta
+PT;2014-01-31;Neutra;23;22,89;0,3;B;reta
+PT;2014-02-28;Neutra;16;16,0;0,22;B;reta
+PT;2014-03-31;Neutra;16;16,02;0,22;B;reta
+PT;2014-04-30;Neutra;21;20,85;0,22;B;reta
+PT;2014-05-31;Neutra;34;33,9;0,22;B;reta
+PT;2014-06-30;Neutra;52;51,98;0,22;B;reta
+PT;2014-07-31;Neutra;33;32,9;0,22;B;reta
+PT;2014-08-31;Neutra;78;77,91;0,22;B;reta
+PT;2014-09-30;Neutra;113;113,0;0,22;B;reta
+PT;2014-10-31;Neutra;123;123,06;0,22;B;reta
+PT;2014-11-30;Neutra;43;42,93;0,22;B;reta
+PT;2014-12-31;Neutra;38;37,9;0,22;B;reta
+PT;2015-01-31;Neutra;37;36,93;0,22;B;reta
+PT;2015-02-28;Neutra;48;47,77;0,26;B;reta
+PT;2015-03-31;Neutra;47;47,09;0,26;B;reta
+PT;2015-04-30;Neutra;24;23,94;0,22;B;reta
+PT;2015-05-31;Neutra;36;36,04;0,25;B;reta
+PT;2015-06-30;Neutra;35;34,62;0,3;B;reta
+PT;2014-01-31;Ambivalente;3;2,82;0,3;B;reta
+PT;2014-02-28;Ambivalente;2;2,05;0,36;B;reta
+PT;2014-03-31;Ambivalente;2;1,75;0,22;B;reta
+PT;2014-04-30;Ambivalente;2;1,75;0,3;B;reta
+PT;2014-05-31;Ambivalente;3;2,92;0,3;B;reta
+PT;2014-06-30;Ambivalente;12;11,9;0,22;B;reta
+PT;2014-07-31;Ambivalente;9;8,9;0,22;B;reta
+PT;2014-08-31;Ambivalente;4;3,93;0,23;B;reta
+PT;2014-09-30;Ambivalente;2;1,9;0,22;B;reta
+PT;2014-10-31;Ambivalente;6;5,86;0,22;B;reta
+PT;2014-11-30;Ambivalente;6;5,93;0,22;B;reta
+PT;2014-12-31;Ambivalente;2;1,82;0,22;B;reta
+PT;2015-01-31;Ambivalente;7;6,89;0,22;B;reta
+PT;2015-02-28;Ambivalente;4;3,93;0,22;B;reta
+PT;2015-03-31;Ambivalente;9;8,86;0,22;B;reta
+PT;2015-04-30;Ambivalente;5;5,01;0,28;B;reta
+PT;2015-05-31;Ambivalente;6;5,54;0,22;B;reta
+PT;2015-06-30;Ambivalente;5;5,2;0,3;B;reta
+Governo Federal;2014-01-31;Favorável;16;15,62;0,59;C;reta
+Governo Federal;2014-02-28;Favorável;9;8,83;0,44;C;reta
+Governo Federal;2014-03-31;Favorável;14;13,6;0,44;C;reta
+Governo Federal;2014-04-30;Favorável;11;10,74;0,44;C;reta
+Governo Federal;2014-05-31;Favorável;23;23,01;0,44;C;reta
+Governo Federal;2014-06-30;Favorável;23;23,1;0,44;C;reta
+Governo Federal;2014-07-31;Favorável;16;16,38;0,51;C;reta
+Governo Federal;2014-08-31;Favorável;16;15,97;0,44;C;reta
+Governo Federal;2014-09-30;Favorável;8;7,61;0,44;C;reta
+Governo Federal;2014-10-31;Favorável;17;16,52;0,47;C;reta
+Governo Federal;2014-11-30;Favorável;29;29,15;0,44;C;reta
+Governo Federal;2014-12-31;Favorável;24;23,73;0,44;C;reta
+Governo Federal;2015-01-31;Favorável;29;28,77;0,44;C;reta
+Governo Federal;2015-02-28;Favorável;17;16,7;0,44;C;reta
+Governo Federal;2015-03-31;Favorável;18;18,02;0,5;C;reta
+Governo Federal;2015-04-30;Favorável;12;11,76;0,44;C;reta
+Governo Federal;2015-05-31;Favorável;10;10,42;0,45;C;reta
+Governo Federal;2015-06-30;Favorável;11;10,66;0,59;C;reta
+Governo Federal;2014-01-31;Contrária;197;196,93;0,59;C;reta
+Governo Federal;2014-02-28;Contrária;216;216,0;0,44;C;reta
+Governo Federal;2014-03-31;Contrária;303;303,11;0,44;C;reta
+Governo Federal;2014-04-30;Contrária;293;293,09;0,44;C;reta
+Governo Federal;2014-05-31;Contrária;360;360,26;0,44;C;reta
+Governo Federal;2014-06-30;Contrária;257;256,75;0,56;C;reta
+Governo Federal;2014-07-31;Contrária;256;256,25;0,44;C;reta
+Governo Federal;2014-08-31;Contrária;227;227,03;0,44;C;reta
+Governo Federal;2014-09-30;Contrária;316;316,04;0,44;C;reta
+Governo Federal;2014-10-31;Contrária;273;273,22;0,44;C;reta
+Governo Federal;2014-11-30;Contrária;342;342,05;0,44;C;reta
+Governo Federal;2014-12-31;Contrária;315;315,09;0,44;C;reta
+Governo Federal;2015-01-31;Contrária;319;319,16;0,44;C;reta
+Governo Federal;2015-02-28;Contrária;374;374,17;0,44;C;reta
+Governo Federal;2015-03-31;Contrária;452;452,32;0,44;C;reta
+Governo Federal;2015-04-30;Contrária;327;327,3;0,44;C;reta
+Governo Federal;2015-05-31;Contrária;307;307,22;0,44;C;reta
+Governo Federal;2015-06-30;Contrária;215;215,25;0,59;C;reta
+Governo Federal;2014-01-31;Neutra;111;110,98;0,59;C;reta
+Governo Federal;2014-02-28;Neutra;68;67,84;0,44;C;reta
+Governo Federal;2014-03-31;Neutra;81;80,85;0,44;C;reta
+Governo Federal;2014-04-30;Neutra;68;67,53;0,48;C;reta
+Governo Federal;2014-05-31;Neutra;70;70,04;0,49;C;reta
+Governo Federal;2014-06-30;Neutra;118;117,68;0,44;C;reta
+Governo Federal;2014-07-31;Neutra;120;120,07;0,44;C;reta
+Governo Federal;2014-08-31;Neutra;127;126,84;0,44;C;reta
+Governo Federal;2014-09-30;Neutra;162;161,92;0,44;C;reta
+Governo Federal;2014-10-31;Neutra;85;84,85;0,44;C;reta
+Governo Federal;2014-11-30;Neutra;118;117,86;0,44;C;reta
+Governo Federal;2014-12-31;Neutra;148;148,22;0,54;C;reta
+Governo Federal;2015-01-31;Neutra;149;148,89;0,44;C;reta
+Governo Federal;2015-02-28;Neutra;129;128,85;0,44;C;reta
+Governo Federal;2015-03-31;Neutra;133;133,07;0,44;C;reta
+Governo Federal;2015-04-30;Neutra;115;114,88;0,44;C;reta
+Governo Federal;2015-05-31;Neutra;98;97,87;0,44;C;reta
+Governo Federal;2015-06-30;Neutra;111;110,91;0,59;C;reta
+Governo Federal;2014-01-31;Ambivalente;32;31,8;0,59;C;reta
+Governo Federal;2014-02-28;Ambivalente;14;13,8;0,44;C;reta
+Governo Federal;2014-03-31;Ambivalente;25;24,76;0,44;C;reta
+Governo Federal;2014-04-30;Ambivalente;16;15,81;0,44;C;reta
+Governo Federal;2014-05-31;Ambivalente;29;28,84;0,44;C;reta
+Governo Federal;2014-06-30;Ambivalente;15;14,69;0,44;C;reta
+Governo Federal;2014-07-31;Ambivalente;26;25,79;0,44;C;reta
+Governo Federal;2014-08-31;Ambivalente;12;11,78;0,44;C;reta
+Governo Federal;2014-09-30;Ambivalente;15;14,96;0,44;C;reta
+Governo Federal;2014-10-31;Ambivalente;19;19,45;0,44;C;reta
+Governo Federal;2014-11-30;Ambivalente;22;21,94;0,44;C;reta
+Governo Federal;2014-12-31;Ambivalente;39;38,72;0,44;C;reta
+Governo Federal;2015-01-31;Ambivalente;43;42,79;0,44;C;reta
+Governo Federal;2015-02-28;Ambivalente;25;24,81;0,44;C;reta
+Governo Federal;2015-03-31;Ambivalente;34;33,76;0,44;C;reta
+Governo Federal;2015-04-30;Ambivalente;21;20,76;0,44;C;reta
+Governo Federal;2015-05-31;Ambivalente;30;29,85;0,44;C;reta
+Governo Federal;2015-06-30;Ambivalente;32;31,5;0,59;C;reta

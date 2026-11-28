@@ -1,0 +1,7 @@
+# Faixas amplas. O conjunto exato em que tudo foi testado (Python 3.13) está em requirements-testado.txt.
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+Pillow>=10.0
+pytest>=7.4        # só para rodar os testes

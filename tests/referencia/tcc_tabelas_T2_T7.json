@@ -1,0 +1,736 @@
+{
+ "T2": [
+  [
+   "Veículo",
+   "Peças",
+   "Na janela",
+   "Manchetes e chamadas",
+   "Opinião",
+   "Período no arquivo"
+  ],
+  [
+   "Jornal Nacional",
+   "1.785",
+   "1.675",
+   "1.782 (99,8%)",
+   "2 (0,1%)",
+   "20/08/2015 a 31/12/2018"
+  ],
+  [
+   "Folha de S.Paulo",
+   "1.774",
+   "1.748",
+   "693 (39,1%)",
+   "1.081 (60,9%)",
+   "18/08/2015 a 06/05/2018"
+  ],
+  [
+   "O Globo",
+   "1.554",
+   "1.547",
+   "656 (42,2%)",
+   "897 (57,7%)",
+   "17/08/2015 a 29/04/2018"
+  ],
+  [
+   "O Estado de S. Paulo",
+   "986",
+   "979",
+   "496 (50,3%)",
+   "490 (49,7%)",
+   "22/08/2015 a 26/04/2018"
+  ],
+  [
+   "Estado de Minas",
+   "145",
+   "130",
+   "80 (55,2%)",
+   "63 (43,4%)",
+   "01/06/2015 a 25/01/2018"
+  ],
+  [
+   "Valor Econômico",
+   "99",
+   "77",
+   "39 (39,4%)",
+   "60 (60,6%)",
+   "01/06/2016 a 26/11/2018"
+  ],
+  [
+   "Total",
+   "6.343",
+   "6.156",
+   "3.746 (59,1%)",
+   "2.593 (40,9%)",
+   "01/06/2015 a 31/12/2018"
+  ]
+ ],
+ "T3": [
+  [
+   "Ator",
+   "N",
+   "Contrária (%)",
+   "Favorável (%)",
+   "Neutra (%)",
+   "Ambivalente (%)"
+  ],
+  [
+   "Governo, PT e atores diretamente atingidos pela investigação"
+  ],
+  [
+   "Governo Federal",
+   "2.133",
+   "72,2",
+   "5,1",
+   "15,3",
+   "7,5"
+  ],
+  [
+   "PT",
+   "1.822",
+   "83,7",
+   "0,8",
+   "12,4",
+   "3,1"
+  ],
+  [
+   "Lula",
+   "1.880",
+   "81,4",
+   "1,4",
+   "11,3",
+   "5,9"
+  ],
+  [
+   "Dilma Rousseff",
+   "1.561",
+   "75,8",
+   "1,7",
+   "19,4",
+   "3,1"
+  ],
+  [
+   "Michel Temer",
+   "1.541",
+   "64,8",
+   "8,2",
+   "18,0",
+   "9,0"
+  ],
+  [
+   "MDB",
+   "1.307",
+   "74,4",
+   "1,1",
+   "20,1",
+   "4,3"
+  ],
+  [
+   "Eduardo Cunha",
+   "779",
+   "88,6",
+   "0,4",
+   "8,0",
+   "3,1"
+  ],
+  [
+   "Renan Calheiros",
+   "480",
+   "79,0",
+   "0,8",
+   "15,2",
+   "5,0"
+  ],
+  [
+   "Sérgio Cabral",
+   "242",
+   "94,6",
+   "0,4",
+   "2,9",
+   "2,1"
+  ],
+  [
+   "Aécio Neves",
+   "379",
+   "78,9",
+   "4,7",
+   "12,4",
+   "4,0"
+  ],
+  [
+   "PSDB, seu entorno e a oposição legislativa"
+  ],
+  [
+   "PSDB",
+   "649",
+   "59,9",
+   "5,5",
+   "30,0",
+   "4,5"
+  ],
+  [
+   "José Serra",
+   "117",
+   "66,7",
+   "4,3",
+   "25,6",
+   "3,4"
+  ],
+  [
+   "Geraldo Alckmin",
+   "130",
+   "49,2",
+   "7,7",
+   "30,0",
+   "13,1"
+  ],
+  [
+   "Rodrigo Maia",
+   "175",
+   "41,7",
+   "2,9",
+   "50,3",
+   "5,1"
+  ],
+  [
+   "Fernando Henrique Cardoso",
+   "210",
+   "35,2",
+   "17,1",
+   "41,0",
+   "6,7"
+  ],
+  [
+   "Oposição no Legislativo Federal",
+   "156",
+   "26,9",
+   "5,1",
+   "65,4",
+   "2,6"
+  ],
+  [
+   "Aparato de persecução e Judiciário"
+  ],
+  [
+   "Ministério Público Federal (MPF, PGR)",
+   "1.963",
+   "11,9",
+   "9,9",
+   "72,1",
+   "6,1"
+  ],
+  [
+   "Judiciário Federal",
+   "2.751",
+   "13,5",
+   "8,5",
+   "71,4",
+   "6,5"
+  ],
+  [
+   "Sergio Moro",
+   "905",
+   "7,5",
+   "16,4",
+   "72,3",
+   "3,9"
+  ],
+  [
+   "Polícia Federal",
+   "1.232",
+   "5,8",
+   "10,6",
+   "79,2",
+   "4,4"
+  ]
+ ],
+ "T4": [
+  [
+   "Veículo",
+   "Peças",
+   "Lula: Contrária (%)",
+   "PT: Contrária (%)",
+   "Judiciário Federal: Contrária (%)",
+   "Sergio Moro: Contrária (%)",
+   "Impeachment Dilma: Favorável (%)"
+  ],
+  [
+   "Jornal Nacional",
+   "1.785",
+   "78,6 (434)",
+   "79,7 (467)",
+   "2,8 (1045)",
+   "3,8 (346)",
+   "27,8 (90)"
+  ],
+  [
+   "Folha de S.Paulo",
+   "1.774",
+   "69,7 (455)",
+   "76,5 (498)",
+   "21,6 (654)",
+   "18,8 (202)",
+   "19,5 (246)"
+  ],
+  [
+   "O Globo",
+   "1.554",
+   "89,7 (561)",
+   "94,1 (458)",
+   "18,6 (581)",
+   "4,1 (197)",
+   "43,5 (147)"
+  ],
+  [
+   "O Estado de S. Paulo",
+   "986",
+   "87,1 (342)",
+   "88,8 (322)",
+   "20,1 (374)",
+   "2,4 (126)",
+   "59,8 (92)"
+  ],
+  [
+   "Estado de Minas (a)",
+   "145",
+   "88,3 (60)",
+   "79,2 (48)",
+   "8,8 (57)",
+   "4,8 (21)",
+   "60,0 (25)"
+  ],
+  [
+   "Valor Econômico (a)",
+   "99",
+   "64,3 (28)",
+   "58,6 (29)",
+   "35,0 (40)",
+   "38,5 (13)",
+   "16,7 (6)"
+  ]
+ ],
+ "T5": [
+  [
+   "Recorte",
+   "N",
+   "Contrária (%)",
+   "Favorável (%)",
+   "Jornal Nacional (% de N)",
+   "Favorável nos impressos (%)"
+  ],
+  [
+   "Governo Federal"
+  ],
+  [
+   "Até 11/05/2016 (véspera do afastamento de Dilma Rousseff)",
+   "682",
+   "85,0",
+   "1,2",
+   "40,0",
+   "1,7 (409)"
+  ],
+  [
+   "A partir de 12/05/2016",
+   "1.451",
+   "66,1",
+   "7,0",
+   "34,0",
+   "9,6 (958)"
+  ],
+  [
+   "Aécio Neves"
+  ],
+  [
+   "Até 16/05/2017",
+   "167",
+   "68,9",
+   "4,8",
+   "25,7",
+   "1,6 (124)"
+  ],
+  [
+   "A partir de 17/05/2017 (gravações da JBS)",
+   "212",
+   "86,8",
+   "4,7",
+   "29,2",
+   "6,0 (150)"
+  ],
+  [
+   "Sergio Moro"
+  ],
+  [
+   "2016",
+   "381",
+   "6,8",
+   "21,0",
+   "33,9",
+   "25,4 (252)"
+  ],
+  [
+   "2017",
+   "397",
+   "6,8",
+   "13,6",
+   "40,8",
+   "21,7 (235)"
+  ],
+  [
+   "2018",
+   "127",
+   "11,8",
+   "11,0",
+   "43,3",
+   "15,3 (72)"
+  ]
+ ],
+ "T6": [
+  [
+   "Mês do marco",
+   "Acontecimentos do mês",
+   "Peças no mês",
+   "Contrárias a Lula no mês",
+   "Contrárias a Lula no mês anterior"
+  ],
+  [
+   "mar/2016",
+   "Condução coercitiva de Lula (4/3); divulgação das gravações Lula–Dilma (16/3)",
+   "362",
+   "190",
+   "62"
+  ],
+  [
+   "mai/2016",
+   "Afastamento de Dilma Rousseff (12/5)",
+   "232",
+   "51",
+   "49"
+  ],
+  [
+   "mai/2017",
+   "Depoimento de Lula a Sergio Moro (10/5); gravações da JBS (17–18/5)",
+   "485",
+   "147",
+   "89"
+  ],
+  [
+   "jul/2017",
+   "Sentença de Sergio Moro no caso do triplex (12/7)",
+   "207",
+   "46",
+   "56"
+  ],
+  [
+   "jan/2018",
+   "TRF-4 confirma e amplia a condenação de Lula (24/1)",
+   "102",
+   "43",
+   "21"
+  ],
+  [
+   "abr/2018",
+   "Prisão de Lula (7/4)",
+   "136",
+   "61",
+   "33"
+  ]
+ ],
+ "Quadro1": [
+  [
+   "Data",
+   "Veículo",
+   "Título (como registrado no LEMEP)",
+   "Valência registrada"
+  ],
+  [
+   "04/03/2016  –  Condução coercitiva de Lula"
+  ],
+  [
+   "04/03/2016",
+   "O Globo (Manchete)",
+   "“Delação de Delcídio põe Dilma no centro da Lava- Jato”",
+   "Lula C; Dilma C"
+  ],
+  [
+   "05/03/2016",
+   "O Globo (Manchete)",
+   "“Lava Jato atinge Lula e o obriga a depor, ex-presidente vê preseguição”",
+   "Lula C"
+  ],
+  [
+   "04/03/2016",
+   "Jornal Nacional (Chamada)",
+   "“PF leva Lula para depor a investigadores da Lava Jato em SP”",
+   "Lula C; PT C; Moro N; PF N"
+  ],
+  [
+   "16/03/2016  –  Moro retira o sigilo das gravações Lula–Dilma (no mesmo dia, Lula é nomeado ministro)"
+  ],
+  [
+   "16/03/2016",
+   "Folha de S.Paulo (Manchete)",
+   "“Dilma usou Mercadante para tentar sabotar a Lava Jato, acusa Delcídio”",
+   "Lula C; PT C; Gov. Federal C; Dilma C; Judiciário N"
+  ],
+  [
+   "16/03/2016",
+   "O Globo (Manchete)",
+   "“Janot vai pedir investigação de Lula, Temer, Mercadante e Aécio”",
+   "Lula C; Dilma C; Temer C; Aécio C"
+  ],
+  [
+   "17/03/2016",
+   "Folha de S.Paulo (Manchete)",
+   "“Presidente atuou para evitar a prisão de Lula, indica gravação”",
+   "Lula C; Gov. Federal C"
+  ],
+  [
+   "17/03/2016",
+   "O Globo (Manchete)",
+   "“Diálogo ameaça Dilma”",
+   "Lula C; Dilma C"
+  ],
+  [
+   "17/03/2016",
+   "O Estado de S. Paulo (Manchete)",
+   "“Multidão vai às ruas contra manobra para blindar Lula”",
+   "Lula C; Dilma C; PF N; MPF N"
+  ],
+  [
+   "16/03/2016",
+   "Jornal Nacional (Chamada)",
+   "“Justiça torna público um diálogo entre Lula e a presidente Dilma Rousseff”",
+   "Lula C; Gov. Federal C; Dilma C; Aécio A; Moro N; Judiciário A; PF N; MPF C"
+  ],
+  [
+   "16/03/2016",
+   "Jornal Nacional (Chamada)",
+   "“Sérgio Moro justifica fim do sigilo de gravações da Operação Lava Jato”",
+   "Lula C; Gov. Federal C; Moro F; Judiciário N"
+  ],
+  [
+   "12/05/2016  –  Afastamento de Dilma Rousseff; posse de Michel Temer"
+  ],
+  [
+   "13/05/2016",
+   "Folha de S.Paulo (Manchete)",
+   "“Temer assume e defende reformas e gasto social”",
+   "Lula N; Gov. Federal N; Dilma N; Temer A; Judiciário N"
+  ],
+  [
+   "13/05/2016",
+   "O Globo (Manchete)",
+   "“Temer promete ‘governo de salvação’ e Estado menor”",
+   "Gov. Federal F; Dilma C; Temer F"
+  ],
+  [
+   "12/05/2016",
+   "Jornal Nacional (Chamada)",
+   "“Temer defende governo de salvação nacional contra crise econômica”",
+   "Lula N; PT N; Gov. Federal F; Dilma N; Temer F"
+  ],
+  [
+   "12/05/2016",
+   "Jornal Nacional (Chamada)",
+   "“Afastamento de Dilma Rousseff é destaque na imprensa mundial”",
+   "Gov. Federal C; Dilma C; Temer C"
+  ],
+  [
+   "10/05/2017  –  Depoimento de Lula a Sergio Moro"
+  ],
+  [
+   "10/05/2017",
+   "Folha de S.Paulo (Manchete)",
+   "“Lula sofre reveses antes de depor a Sergio Moro”",
+   "Lula C; PT C; Moro N; Judiciário N"
+  ],
+  [
+   "11/05/2017",
+   "Folha de S.Paulo (Manchete)",
+   "“Lula nega posse de tríplex e atribui decisões a Marisa”",
+   "Lula C; PT C; Moro N"
+  ],
+  [
+   "11/05/2017",
+   "O Globo (Manchete)",
+   "“Lula atribui a Marisa decisões sobre tríplex e confirma reunião com Duque”",
+   "Lula C; PT C; Moro N"
+  ],
+  [
+   "11/05/2017",
+   "O Estado de S. Paulo (Manchete)",
+   "“Interesse por triplex era de Marisa, diz Lula a Moro”",
+   "Lula C; PT C"
+  ],
+  [
+   "10/05/2017",
+   "Jornal Nacional (Chamada)",
+   "“Lula é interrogado como réu pela segunda vez na Lava Jato”",
+   "Lula C; Moro N"
+  ],
+  [
+   "18/05/2017  –  Gravações da JBS (Temer e Aécio Neves)"
+  ],
+  [
+   "18/05/2017",
+   "Folha de S.Paulo (Manchete)",
+   "“Áudio de conversa de Temer e empresário encurrala governo”",
+   "Gov. Federal C; Temer C; PF N; MPF N"
+  ],
+  [
+   "18/05/2017",
+   "O Globo (Manchete)",
+   "“O PAÍS NA INCERTEZA”",
+   "Gov. Federal C; Temer C"
+  ],
+  [
+   "18/05/2017",
+   "O Estado de S. Paulo (Manchete)",
+   "“Temer deu aval para compra de silêncio de Cunha, acusa JBS, presidente nega”",
+   "Temer C; PF N"
+  ],
+  [
+   "19/05/2017",
+   "O Globo (Manchete)",
+   "“‘NÃO RENUNCIAREI’”",
+   "Gov. Federal C; Temer C; PF N; MPF N"
+  ],
+  [
+   "19/05/2017",
+   "O Estado de S. Paulo (Manchete)",
+   "“STF manda investigar Temer, presidente diz que não renuncia”",
+   "Gov. Federal C; Temer C; Judiciário N; MPF N"
+  ],
+  [
+   "18/05/2017",
+   "Jornal Nacional (Chamada)",
+   "“Supremo afasta de suas funções o senador tucano Aécio Neves”",
+   "Temer C; Aécio C; Judiciário N; PF N; MPF C"
+  ],
+  [
+   "18/05/2017",
+   "Jornal Nacional (Chamada)",
+   "“Dono da JBS grava conversa com Aécio em que ele pede dinheiro”",
+   "Gov. Federal C; Temer C; Aécio C; Judiciário N; PF N"
+  ],
+  [
+   "12/07/2017  –  Sentença de Moro no caso do triplex"
+  ],
+  [
+   "13/07/2017",
+   "O Globo (Manchete)",
+   "“LULA É O PRIMEIRO EX-PRESIDENTE CONDENADO”",
+   "Lula C; PT N; Moro N; Judiciário N; MPF N"
+  ],
+  [
+   "13/07/2017",
+   "O Estado de S. Paulo (Manchete)",
+   "“Moro condena Lula 9 anos e 6 meses de prisão 19 anos sem cargos públicos”",
+   "Lula C; PT N; Moro N; MPF N"
+  ],
+  [
+   "12/07/2017",
+   "Jornal Nacional (Chamada)",
+   "“Sérgio Moro condena ex-presidente Lula a 9 anos e 6 meses de prisão”",
+   "Lula C; PT C; Moro N; Judiciário N; PF N; MPF N"
+  ],
+  [
+   "24/01/2018  –  TRF-4 confirma e amplia a condenação de Lula"
+  ],
+  [
+   "25/01/2018",
+   "Folha de S.Paulo (Manchete)",
+   "“Unânime, tribunal condena Lula, eleva pena e dificulta candidatura”",
+   "Lula C; PT C; Moro N; Judiciário A"
+  ],
+  [
+   "25/01/2018",
+   "O Globo (Manchete)",
+   "“Condenação unânime esvazia candidatura de Lula ao Planalto”",
+   "Lula C; PT C; Gov. Federal C; Moro N; Judiciário N"
+  ],
+  [
+   "25/01/2018",
+   "O Estado de S. Paulo (Manchete)",
+   "“TRIBUNAL AUMENTA PENA DE LULA E CANDIDATURA DEVE SER IMPEDIDA”",
+   "Lula C; Moro N; Judiciário N"
+  ],
+  [
+   "25/01/2018",
+   "Estado de Minas (Manchete)",
+   "“DERROTA DE LULA AMPLIA INCERTEZAS NA SUCESSÃO”",
+   "Lula A; PT N; Gov. Federal N; Temer N; Moro N; Judiciário N; MPF N"
+  ],
+  [
+   "24/01/2018",
+   "Jornal Nacional (Chamada)",
+   "“Relator mantém condenação de Lula e aumenta pena para 12 anos de prisão”",
+   "Lula C; Moro N; Judiciário N; MPF N"
+  ]
+ ],
+ "T7": [
+  [
+   "Ator",
+   "Peças",
+   "Contrária",
+   "Favorável",
+   "Neutra",
+   "Ambivalente",
+   "Contrária no corpus (%)"
+  ],
+  [
+   "Governo Federal",
+   "15",
+   "11",
+   "2",
+   "2",
+   "0",
+   "72,2"
+  ],
+  [
+   "Lula",
+   "25",
+   "22",
+   "0",
+   "2",
+   "1",
+   "81,4"
+  ],
+  [
+   "Ministério Público Federal (MPF, PGR)",
+   "11",
+   "2",
+   "0",
+   "9",
+   "0",
+   "11,9"
+  ],
+  [
+   "Judiciário Federal",
+   "15",
+   "0",
+   "0",
+   "13",
+   "2",
+   "13,5"
+  ],
+  [
+   "Sergio Moro",
+   "15",
+   "0",
+   "1",
+   "14",
+   "0",
+   "7,5"
+  ],
+  [
+   "Polícia Federal",
+   "9",
+   "0",
+   "0",
+   "9",
+   "0",
+   "5,8"
+  ]
+ ]
+}

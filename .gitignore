@@ -1,0 +1,186 @@
+# =============================================================================
+# .gitignore — LEMEP / Lava Jato
+#
+# Regra de ouro: dados brutos do LEMEP (corpus, títulos linha a linha) NÃO
+# entram no repositório. Só agregados, scripts, prints do Manchetômetro e
+# resultados versionados podem ser publicados. Ver README, seção "Decisões
+# sobre dados".
+#
+# O que DEVE entrar (não ignorar aqui):
+#   - data/prints_manchetometro/geracao1/*.png      (6 PNGs)
+#   - data/prints_manchetometro/geracao2/*.png      (8 PNGs)
+#   - data/referencia/{corpus_contagens_mensais.json, datafolha_corrupcao.csv,
+#                      fig5_curva_reconstituida.csv}
+#   - resultados/**/*.csv, resultados/**/*.json
+#   - corpus/*.py                                   (só os scripts)
+#   - analises_site/, digitalizacao/, figuras/, tests/
+#   - config.py, Makefile, README.md, pytest.ini, requirements*.txt,
+#     executar_tudo.py, .gitignore
+# =============================================================================
+
+# ---------------------------------------------------------------- corpus bruto (NUNCA)
+# Scripts corpus/*.py continuam entrando; só os dados são bloqueados.
+corpus/**/*.csv
+corpus/**/*.xlsx
+corpus/**/*.xls
+corpus/**/*.json
+corpus/**/*.parquet
+corpus/**/*.zip
+corpus/**/*.txt
+corpus/**/*.tsv
+corpus/**/*.feather
+
+# ---------------------------------------------------------------- listas de títulos linha a linha
+# Decisão: só a contagem por grupo é publicada (README, decisão nº 4).
+**/titulos*.csv
+**/*_titulos*.csv
+**/lista_titulos*
+**/sondagem_titulos*
+**/sondagem*.csv
+**/quadro1_pecas.csv
+data/referencia/quadro1_pecas.csv
+
+# ---------------------------------------------------------------- data/raw (só .gitkeep)
+# O corpus do LEMEP é cedido pela universidade; não há autorização de
+# redistribuição documentada (README, decisão nº 1).
+data/raw/*
+!data/raw/.gitkeep
+
+# ---------------------------------------------------------------- trabalho/ (scratch)
+trabalho/
+**/trabalho_local/
+**/tmp/
+**/*.tmp
+**/*.log
+
+# ---------------------------------------------------------------- Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# ---------------------------------------------------------------- ambientes virtuais
+.venv/
+venv/
+ENV/
+env/
+.conda/
+.env
+.env.*
+
+# ---------------------------------------------------------------- editores e OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------------- arquivos do perfil do Windows
+# Blindagem contra git init acidental na home do usuário (já aconteceu).
+NTUSER.*
+ntuser.*
+NTUSER.DAT*
+ntuser.dat*
+AppData/
+Application Data/
+Cookies/
+Configurações Locais/
+Dados de Aplicativos/
+Menu Iniciar/
+Meus Documentos/
+Modelos/
+Recent/
+SendTo/
+Ambiente de Impressão/
+Ambiente de Rede/
+OneDrive/
+OneDrive - correiosbrasil/
+Favorites/
+Links/
+Music/
+Pictures/
+Saved Games/
+Searches/
+Videos/
+Contacts/
+Desktop/
+Documents/
+Downloads/
+.anaconda/
+.conda/
+.continuum/
+.config/
+.copilot/
+.cursor/
+.docker/
+.EasyOCR/
+.idlerc/
+.ipython/
+.jupyter/
+.keras/
+.kimi-webbridge/
+.kimi-work/
+.lesshst
+.local/
+.matplotlib/
+.ollama/
+.receitanet/
+.rfb/
+.spyder-py3/
+.streamlit/
+.thumbnails/
+.vscode-shared/
+.wdm/
+anaconda3/
+IntelGraphicsProfiles/
+PyCharmMiscProject/
+output/
+ibisPaint/
+
+# ---------------------------------------------------------------- notebooks e dados soltos na home
+# Nenhum CSV/XLSX/PDF/PNG/MP4 solto na raiz do usuário deve entrar por engano.
+# (Os do projeto estão em subpastas específicas e passam pelo filtro acima.)
+/corpus_*.csv
+/banco_de_dados_*.csv
+/folha_2013_*.csv
+/tabela_codificacao_*.csv
+/base_unificada.xlsx
+/frota_total.xlsx
+/veiculos_desativados.xlsx
+/titanic1.parquet
+/titanic1.pkl
+/Untitled.ipynb
